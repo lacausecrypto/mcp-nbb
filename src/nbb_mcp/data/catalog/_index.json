@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-11-18T19:16:37+00:00",
-  "dataflow_count": 223,
+  "built_at": "2026-11-30T12:31:34+00:00",
+  "dataflow_count": 224,
   "schema_version": 2,
   "categories": {
     "balance_of_payments": 13,
@@ -12,7 +12,7 @@
     "imf_sdds": 28,
     "labour_population": 5,
     "national_accounts": 17,
-    "other": 7,
+    "other": 8,
     "prices": 8,
     "public_finances": 24,
     "regional": 19,
@@ -311,6 +311,13 @@
       "id": "DF_CREDNFC",
       "version": "1.0",
       "category": "financial_institutions",
+      "is_final": true
+    },
+    {
+      "agency": "BE2",
+      "id": "DF_DWA",
+      "version": "1.0",
+      "category": "other",
       "is_final": true
     },
     {
