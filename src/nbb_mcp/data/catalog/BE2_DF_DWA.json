@@ -1,0 +1,477 @@
+{
+  "agency": "BE2",
+  "id": "DF_DWA",
+  "version": "1.0",
+  "category": "other",
+  "is_final": true,
+  "names": {
+    "en": "Distributional Wealth Accounts",
+    "fr": "Comptes distributionnels de patrimoine",
+    "nl": "Distributieve vermogensrekeningen",
+    "de": "Distributional Wealth Accounts"
+  },
+  "frequencies_available": [
+    "Q"
+  ],
+  "default_frequency": "Q",
+  "time_coverage": {
+    "start": "2010-10-01",
+    "end": "2026-06-30"
+  },
+  "observation_count": 6174,
+  "availability_filtered": true,
+  "dimensions": [
+    {
+      "id": "FREQ",
+      "position": 1,
+      "name": "FREQ",
+      "codes": [
+        {
+          "id": "Q",
+          "name": "Quarterly"
+        }
+      ],
+      "total_codes": 1,
+      "truncated": false
+    },
+    {
+      "id": "CL_DWA_INSTRUMENT",
+      "position": 2,
+      "name": "CL_DWA_INSTRUMENT",
+      "codes": [
+        {
+          "id": "NWA_EUR_MN",
+          "name": "Average net wealth (in euros)"
+        },
+        {
+          "id": "NWA_EUR_MD",
+          "name": "Median net wealth (in euros)"
+        },
+        {
+          "id": "NWA_GI",
+          "name": "Gini-coefficient"
+        },
+        {
+          "id": "NWA_T10_PT",
+          "name": "Net wealth: share of the top 10%"
+        },
+        {
+          "id": "NWA_B50_PT",
+          "name": "Net wealth: share of the bottom 50%"
+        },
+        {
+          "id": "NWA_T5_PT",
+          "name": "Net wealth: share of the top 5%"
+        },
+        {
+          "id": "NWA_D10_EUR_T",
+          "name": "Net wealth threshold of decile 10 (in euros)"
+        },
+        {
+          "id": "NWA_EUR",
+          "name": "Net wealth"
+        },
+        {
+          "id": "NWA_B50_EUR",
+          "name": "held by bottom 50"
+        },
+        {
+          "id": "NWA_D6_EUR",
+          "name": "held by decile 6"
+        },
+        {
+          "id": "NWA_D7_EUR",
+          "name": "held by decile 7"
+        },
+        {
+          "id": "NWA_D8_EUR",
+          "name": "held by decile 8"
+        },
+        {
+          "id": "NWA_D9_EUR",
+          "name": "held by decile 9"
+        },
+        {
+          "id": "NWA_D10_EUR",
+          "name": "held by decile 10"
+        },
+        {
+          "id": "F_NNA_EUR",
+          "name": "Total assets"
+        },
+        {
+          "id": "F_NNA_B50_EUR",
+          "name": "held by bottom 50"
+        },
+        {
+          "id": "F_NNA_D6_EUR",
+          "name": "held by decile 6"
+        },
+        {
+          "id": "F_NNA_D7_EUR",
+          "name": "held by decile 7"
+        },
+        {
+          "id": "F_NNA_D8_EUR",
+          "name": "held by decile 8"
+        },
+        {
+          "id": "F_NNA_D9_EUR",
+          "name": "held by decile 9"
+        },
+        {
+          "id": "F_NNA_D10_EUR",
+          "name": "held by decile 10"
+        },
+        {
+          "id": "F2M_EUR",
+          "name": "Deposits"
+        },
+        {
+          "id": "F2M_B50_EUR",
+          "name": "held by bottom 50"
+        },
+        {
+          "id": "F2M_D6_EUR",
+          "name": "held by decile 6"
+        },
+        {
+          "id": "F2M_D7_EUR",
+          "name": "held by decile 7"
+        },
+        {
+          "id": "F2M_D8_EUR",
+          "name": "held by decile 8"
+        },
+        {
+          "id": "F2M_D9_EUR",
+          "name": "held by decile 9"
+        },
+        {
+          "id": "F2M_D10_EUR",
+          "name": "held by decile 10"
+        },
+        {
+          "id": "F3_EUR",
+          "name": "Debt securities"
+        },
+        {
+          "id": "F3_B50_EUR",
+          "name": "held by bottom 50"
+        },
+        {
+          "id": "F3_D6_EUR",
+          "name": "held by decile 6"
+        },
+        {
+          "id": "F3_D7_EUR",
+          "name": "held by decile 7"
+        },
+        {
+          "id": "F3_D8_EUR",
+          "name": "held by decile 8"
+        },
+        {
+          "id": "F3_D9_EUR",
+          "name": "held by decile 9"
+        },
+        {
+          "id": "F3_D10_EUR",
+          "name": "held by decile 10"
+        },
+        {
+          "id": "F511_EUR",
+          "name": "Listed shares"
+        },
+        {
+          "id": "F511_B50_EUR",
+          "name": "held by bottom 50"
+        },
+        {
+          "id": "F511_D6_EUR",
+          "name": "held by decile 6"
+        },
+        {
+          "id": "F511_D7_EUR",
+          "name": "held by decile 7"
+        },
+        {
+          "id": "F511_D8_EUR",
+          "name": "held by decile 8"
+        },
+        {
+          "id": "F511_D9_EUR",
+          "name": "held by decile 9"
+        },
+        {
+          "id": "F511_D10_EUR",
+          "name": "held by decile 10"
+        },
+        {
+          "id": "F52_EUR",
+          "name": "Investment funds"
+        },
+        {
+          "id": "F52_B50_EUR",
+          "name": "held by bottom 50"
+        },
+        {
+          "id": "F52_D6_EUR",
+          "name": "held by decile 6"
+        },
+        {
+          "id": "F52_D7_EUR",
+          "name": "held by decile 7"
+        },
+        {
+          "id": "F52_D8_EUR",
+          "name": "held by decile 8"
+        },
+        {
+          "id": "F52_D9_EUR",
+          "name": "held by decile 9"
+        },
+        {
+          "id": "F52_D10_EUR",
+          "name": "held by decile 10"
+        },
+        {
+          "id": "F62_EUR",
+          "name": "Life insurance"
+        },
+        {
+          "id": "F62_B50_EUR",
+          "name": "held by bottom 50"
+        },
+        {
+          "id": "F62_D6_EUR",
+          "name": "held by decile 6"
+        },
+        {
+          "id": "F62_D7_EUR",
+          "name": "held by decile 7"
+        },
+        {
+          "id": "F62_D8_EUR",
+          "name": "held by decile 8"
+        },
+        {
+          "id": "F62_D9_EUR",
+          "name": "held by decile 9"
+        },
+        {
+          "id": "F62_D10_EUR",
+          "name": "held by decile 10"
+        },
+        {
+          "id": "F51_EUR",
+          "name": "Financial business wealth"
+        },
+        {
+          "id": "F51_B50_EUR",
+          "name": "held by bottom 50"
+        },
+        {
+          "id": "F51_D6_EUR",
+          "name": "held by decile 6"
+        },
+        {
+          "id": "F51_D7_EUR",
+          "name": "held by decile 7"
+        },
+        {
+          "id": "F51_D8_EUR",
+          "name": "held by decile 8"
+        },
+        {
+          "id": "F51_D9_EUR",
+          "name": "held by decile 9"
+        },
+        {
+          "id": "F51_D10_EUR",
+          "name": "held by decile 10"
+        },
+        {
+          "id": "NUN_EUR",
+          "name": "Housing wealth"
+        },
+        {
+          "id": "NUN_B50_EUR",
+          "name": "held by bottom 50"
+        },
+        {
+          "id": "NUN_D6_EUR",
+          "name": "held by decile 6"
+        },
+        {
+          "id": "NUN_D7_EUR",
+          "name": "held by decile 7"
+        },
+        {
+          "id": "NUN_D8_EUR",
+          "name": "held by decile 8"
+        },
+        {
+          "id": "NUN_D9_EUR",
+          "name": "held by decile 9"
+        },
+        {
+          "id": "NUN_D10_EUR",
+          "name": "held by decile 10"
+        },
+        {
+          "id": "NUB_EUR",
+          "name": "Non financial business wealth"
+        },
+        {
+          "id": "NUB_B50_EUR",
+          "name": "held by bottom 50"
+        },
+        {
+          "id": "NUB_D6_EUR",
+          "name": "held by decile 6"
+        },
+        {
+          "id": "NUB_D7_EUR",
+          "name": "held by decile 7"
+        },
+        {
+          "id": "NUB_D8_EUR",
+          "name": "held by decile 8"
+        },
+        {
+          "id": "NUB_D9_EUR",
+          "name": "held by decile 9"
+        },
+        {
+          "id": "NUB_D10_EUR",
+          "name": "held by decile 10"
+        },
+        {
+          "id": "NNA_EUR",
+          "name": "Total liabilities"
+        },
+        {
+          "id": "NNA_B50_EUR",
+          "name": "held by bottom 50"
+        },
+        {
+          "id": "NNA_D6_EUR",
+          "name": "held by decile 6"
+        },
+        {
+          "id": "NNA_D7_EUR",
+          "name": "held by decile 7"
+        },
+        {
+          "id": "NNA_D8_EUR",
+          "name": "held by decile 8"
+        },
+        {
+          "id": "NNA_D9_EUR",
+          "name": "held by decile 9"
+        },
+        {
+          "id": "NNA_D10_EUR",
+          "name": "held by decile 10"
+        },
+        {
+          "id": "F4B_EUR",
+          "name": "Mortgages"
+        },
+        {
+          "id": "F4B_B50_EUR",
+          "name": "held by bottom 50"
+        },
+        {
+          "id": "F4B_D6_EUR",
+          "name": "held by decile 6"
+        },
+        {
+          "id": "F4B_D7_EUR",
+          "name": "held by decile 7"
+        },
+        {
+          "id": "F4B_D8_EUR",
+          "name": "held by decile 8"
+        },
+        {
+          "id": "F4B_D9_EUR",
+          "name": "held by decile 9"
+        },
+        {
+          "id": "F4B_D10_EUR",
+          "name": "held by decile 10"
+        },
+        {
+          "id": "F4X_EUR",
+          "name": "Other debt"
+        },
+        {
+          "id": "F4X_B50_EUR",
+          "name": "held by bottom 50"
+        },
+        {
+          "id": "F4X_D6_EUR",
+          "name": "held by decile 6"
+        },
+        {
+          "id": "F4X_D7_EUR",
+          "name": "held by decile 7"
+        },
+        {
+          "id": "F4X_D8_EUR",
+          "name": "held by decile 8"
+        },
+        {
+          "id": "F4X_D9_EUR",
+          "name": "held by decile 9"
+        },
+        {
+          "id": "F4X_D10_EUR",
+          "name": "held by decile 10"
+        }
+      ],
+      "total_codes": 98,
+      "truncated": false
+    },
+    {
+      "id": "CL_DWA_INDICATORS",
+      "position": 3,
+      "name": "CL_DWA_INDICATORS",
+      "codes": [
+        {
+          "id": "IND",
+          "name": "Indicators"
+        },
+        {
+          "id": "INS",
+          "name": "Instruments"
+        }
+      ],
+      "total_codes": 2,
+      "truncated": false
+    }
+  ],
+  "primary_measure": "OBS_VALUE",
+  "key_template": "{FREQ}.{CL_DWA_INSTRUMENT}.{CL_DWA_INDICATORS}",
+  "common_queries": [
+    {
+      "label": "Latest value",
+      "key": "all",
+      "params": {
+        "lastNObservations": 1
+      }
+    },
+    {
+      "label": "Last 12 observations",
+      "key": "all",
+      "params": {
+        "lastNObservations": 12
+      }
+    }
+  ],
+  "etag": null,
+  "fetched_at": "2026-12-07T12:18:48+00:00",
+  "schema_version": 2
+}
