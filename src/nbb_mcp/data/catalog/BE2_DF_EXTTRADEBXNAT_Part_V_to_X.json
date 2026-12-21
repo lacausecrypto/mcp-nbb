@@ -18,9 +18,9 @@
   "default_frequency": "M",
   "time_coverage": {
     "start": "2015-01-01",
-    "end": "2026-09-30"
+    "end": "2026-10-31"
   },
-  "observation_count": 44294747,
+  "observation_count": 44514912,
   "availability_filtered": true,
   "dimensions": [
     {
@@ -1651,7 +1651,7 @@
           "name": "Fresh or chilled cuts of domestic ducks, with bone in, n.e.s."
         }
       ],
-      "total_codes": 11571,
+      "total_codes": 11574,
       "truncated": true
     },
     {
@@ -1742,6 +1742,6 @@
     }
   ],
   "etag": null,
-  "fetched_at": "2026-11-18T19:11:38+00:00",
+  "fetched_at": "2026-12-21T09:53:37+00:00",
   "schema_version": 2
 }
