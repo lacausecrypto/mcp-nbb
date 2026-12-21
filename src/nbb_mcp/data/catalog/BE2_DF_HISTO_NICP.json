@@ -18,7 +18,7 @@
     "start": "1900-01-01",
     "end": "2025-12-31"
   },
-  "observation_count": 1164,
+  "observation_count": 1194,
   "availability_filtered": true,
   "dimensions": [
     {
@@ -78,9 +78,13 @@
         {
           "id": "2013",
           "name": "2013"
+        },
+        {
+          "id": "2025",
+          "name": "2025"
         }
       ],
-      "total_codes": 10,
+      "total_codes": 11,
       "truncated": false
     },
     {
@@ -129,6 +133,6 @@
     }
   ],
   "etag": null,
-  "fetched_at": "2026-11-18T19:11:28+00:00",
+  "fetched_at": "2026-12-21T09:56:15+00:00",
   "schema_version": 2
 }
